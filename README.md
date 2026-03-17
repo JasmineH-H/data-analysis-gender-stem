@@ -1,4 +1,4 @@
-# CS5200 Project 3: Gender Equality & Female STEM Participation Analysis
+# Gender Equality & Female STEM Participation Analysis
 **Jiaying Huang**
 
 ## Project Overview
